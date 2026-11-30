@@ -1,0 +1,77 @@
+{
+  "shots": [
+    {
+      "name": "months",
+      "caption": "The whole plan by month: every project and phase on one screen.",
+      "steps": [
+        {
+          "click": {
+            "text": "Months",
+            "selector": "[role=radio]"
+          }
+        }
+      ]
+    },
+    {
+      "name": "phase",
+      "caption": "Open a phase to change its dates, who does it, or mark it done.",
+      "steps": [
+        {
+          "click": {
+            "text": "Window frames"
+          }
+        }
+      ]
+    },
+    {
+      "name": "new-project",
+      "caption": "Start a project with its client, location and status.",
+      "steps": [
+        {
+          "click": {
+            "text": "New project"
+          }
+        }
+      ]
+    },
+    {
+      "name": "timeline-video",
+      "caption": "Drag a double-booked phase to a free week, check its new dates, then see the plan by month.",
+      "alt": "A recording of the projects timeline: the cursor drags the Window frames phase two weeks later, opens it to show its new dates, cancels, and switches the timeline to months.",
+      "video": true,
+      "steps": [
+        {
+          "drag": {
+            "from": {
+              "text": "Window frames"
+            },
+            "to": {
+              "x": 1310,
+              "y": 393
+            }
+          },
+          "seconds": 1.4
+        },
+        {
+          "click": {
+            "text": "Window frames"
+          },
+          "seconds": 1.8
+        },
+        {
+          "click": {
+            "text": "Cancel"
+          },
+          "seconds": 0.6
+        },
+        {
+          "click": {
+            "text": "Months",
+            "selector": "[role=radio]"
+          },
+          "seconds": 2
+        }
+      ]
+    }
+  ]
+}
