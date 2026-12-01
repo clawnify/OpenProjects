@@ -12,6 +12,8 @@ An open-source app template provided by [Clawnify.com](https://clawnify.com).
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenProjects)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/gantt-project-planning?utm_source=github&utm_medium=readme&utm_campaign=OpenProjects): working internal apps you add to your workspace and adapt to your business.
+
 ## See it in action
 
 Conceptual UI illustrations of the app's main capabilities, with fictional example data. Open an image to see the details.
